@@ -1,8 +1,10 @@
 ## before release
- - changelog modify ([Unreleased] to [version number], add [Unreleased])
+ - changelog modify
+     - add [version number]
+     - add Annotation to version number
  - bump to version (`version.rb`, `Gemfile.lock`)
 
-e.g. https://github.com/kibitan/masking/commit/d605de330c6756852c1f2a743f95221218adc301
+e.g. https://github.com/kibitan/masking/pull/30
 
 ## release(publish to RubyGems)
 `rake release`
@@ -13,4 +15,4 @@ e.g. https://github.com/kibitan/masking/commit/d605de330c6756852c1f2a743f9522121
 ## after release
  - version increment(version.rb, Gemfile.lock) to alpha version
 
-e.g. https://github.com/kibitan/masking/commit/4879a7dd606693cdc183a6a3e07f594337b1677b
+e.g. https://github.com/kibitan/masking/pull/44
