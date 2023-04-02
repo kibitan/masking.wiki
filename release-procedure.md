@@ -12,6 +12,9 @@ e.g. https://github.com/kibitan/masking/pull/30
 ### (optional) GitHub package
 `gem push --key github --host https://rubygems.pkg.github.com/kibitan pkg/masking-(version).gem`
 
+### (optional) GitHub releases
+https://cli.github.com/manual/gh_release_create
+
 ## after release
  - version increment(version.rb, Gemfile.lock) to alpha version
 
