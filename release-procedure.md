@@ -7,6 +7,8 @@
 
 e.g. https://github.com/kibitan/masking/pull/30
 
+ - make a PR & merge it 🚀 
+
 ## release(publish to RubyGems)
 `rake release`
 
@@ -14,9 +16,13 @@ e.g. https://github.com/kibitan/masking/pull/30
 `gem push --key github --host https://rubygems.pkg.github.com/kibitan pkg/masking-(version).gem`
 
 ### (optional) GitHub releases
+https://github.com/kibitan/masking/releases
 https://cli.github.com/manual/gh_release_create
 
 ## after release
+ - make the branch of version name. e.g. `increment_version_112`
  - version increment(version.rb, Gemfile.lock) to alpha version
 
 e.g. https://github.com/kibitan/masking/pull/44
+
+ - make a PR & merge it 🚀 
