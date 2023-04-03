@@ -1,4 +1,5 @@
 ## before release
+ - make the branch of version name. e.g. `v1.1.1`
  - changelog modify
      - add [version number]
      - add Annotation to version number
