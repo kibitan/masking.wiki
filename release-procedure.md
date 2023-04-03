@@ -7,7 +7,7 @@
 
 e.g. https://github.com/kibitan/masking/pull/30
 
- - make a PR & merge it 🚀 
+ - make a PR (e.g. `Bump to v1.1.1` ) & merge it 🚀 
 
 ## release(publish to RubyGems)
 `rake release`
@@ -25,4 +25,4 @@ https://cli.github.com/manual/gh_release_create
 
 e.g. https://github.com/kibitan/masking/pull/44
 
- - make a PR & merge it 🚀 
+ - make a PR (e.g. `[skip changelog] Bump to pre release 1.1.2-alpha`) & merge it 🚀 
