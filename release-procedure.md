@@ -43,9 +43,11 @@ docker tag masking ghcr.io/kibitan/masking:1.1.1
 docker push ghcr.io/kibitan/masking:1.1.1
 ```
 
+TODO: apply image spec https://github.com/users/kibitan/packages/container/masking/settings
+
 it can be used like this
 ```sh
-docker run ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking:latest -v
+docker run -v ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking
 ```
 
 it appears here: https://github.com/kibitan?ecosystem=container&tab=packages
