@@ -22,6 +22,7 @@ https://cli.github.com/manual/gh_release_create
 ### (optional) GitHub package - docker container
 https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
 https://github.com/skills/publish-packages
+`docker build -f Dockerfile.ghcr -t masking:$(version_name) .`
 `docker push ghcr.io/kibitan/masking:$(version_name)`
 
 it can be run like this
