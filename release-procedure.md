@@ -34,13 +34,13 @@ mysqldump -uroot --all-databases --complete-insert | docker run -i -v $(pwd)/acc
 docker tag masking ghcr.io/kibitan/masking
 docker push ghcr.io/kibitan/masking
 
-## with version e.g. v1.1.1
-docker build -f Dockerfile.ghcr -t masking:1.1.1 .
+## with version e.g. v1.1.2-alpha (pre version)
+docker build -f Dockerfile.ghcr --build-arg MASKING_VERSION=1.1.2-alpha -t masking:1.1.2-alpha .
 # check works properly
-docker run masking:1.1.1 -v
+docker run masking:1.1.2-alpha -v
 # publish
-docker tag masking ghcr.io/kibitan/masking:1.1.1
-docker push ghcr.io/kibitan/masking:1.1.1
+docker tag masking ghcr.io/kibitan/masking:1.1.2-alpha
+docker push ghcr.io/kibitan/masking:1.1.2-alpha
 ```
 
 TODO: apply image spec https://github.com/users/kibitan/packages/container/masking/settings
