@@ -19,6 +19,11 @@ e.g. https://github.com/kibitan/masking/pull/30
 https://github.com/kibitan/masking/releases
 https://cli.github.com/manual/gh_release_create
 
+### (optional) GitHub package - docker container
+it can be run like this
+`docker run -v ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking:latest -v`
+
+
 ## after release
  - make the branch of version name. e.g. `increment_version_112`
  - version increment(version.rb, Gemfile.lock) to alpha version
