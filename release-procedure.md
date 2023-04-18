@@ -15,6 +15,8 @@ e.g. https://github.com/kibitan/masking/pull/30
 ### (optional) GitHub package
 `gem push --key github --host https://rubygems.pkg.github.com/kibitan pkg/masking-(version).gem`
 
+it appears here: https://github.com/kibitan?ecosystem=rubygems&tab=packages
+
 ### (optional) GitHub releases
 https://github.com/kibitan/masking/releases
 https://cli.github.com/manual/gh_release_create
@@ -46,6 +48,7 @@ it can be used like this
 docker run ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking:latest -v
 ```
 
+it appears here: https://github.com/kibitan?ecosystem=container&tab=packages
 
 ## after release
  - make the branch of version name. e.g. `increment_version_112`
