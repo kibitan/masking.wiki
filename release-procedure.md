@@ -39,8 +39,8 @@ docker build -f Dockerfile.ghcr --build-arg MASKING_VERSION=1.1.2-alpha -t maski
 # check works properly
 docker run masking:1.1.2-alpha -v
 # publish
-docker tag masking ghcr.io/kibitan/masking:1.1.2-alpha
-docker push ghcr.io/kibitan/masking:1.1.2-alpha
+docker tag masking:1.1.1 ghcr.io/kibitan/masking:1.1.1
+docker push ghcr.io/kibitan/masking:1.1.1
 # publish as latest
 docker tag masking:1.1.2-alpha ghcr.io/kibitan/masking:latest
 docker push ghcr.io/kibitan/masking:latest
