@@ -25,13 +25,19 @@ https://github.com/skills/publish-packages
 
 ```sh
 docker build -f Dockerfile.ghcr -t masking .
+# check works properly
 docker run masking -v
 mysqldump -uroot --all-databases --complete-insert | docker run -i -v $(pwd)/acceptance/masking.yml:/app/masking.yml masking
+# publish
+docker tag masking ghcr.io/kibitan/masking
 docker push ghcr.io/kibitan/masking
 
 ## with version e.g. v1.1.1
 docker build -f Dockerfile.ghcr -t masking:1.1.1 .
+# check works properly
 docker run masking:1.1.1 -v
+# publish
+docker tag masking ghcr.io/kibitan/masking:1.1.1
 docker push ghcr.io/kibitan/masking:1.1.1
 ```
 
