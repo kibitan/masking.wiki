@@ -22,11 +22,23 @@ https://cli.github.com/manual/gh_release_create
 ### (optional) GitHub package - docker container
 https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
 https://github.com/skills/publish-packages
-`docker build -f Dockerfile.ghcr -t masking:$(version_name) .`
-`docker push ghcr.io/kibitan/masking:$(version_name)`
 
-it can be run like this
-`docker run -v ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking:latest -v`
+```sh
+docker build -f Dockerfile.ghcr -t masking .
+docker run masking -v
+mysqldump -uroot --all-databases --complete-insert | docker run -i -v $(pwd)/acceptance/masking.yml:/app/masking.yml masking
+docker push ghcr.io/kibitan/masking
+
+## with version e.g. v1.1.1
+docker build -f Dockerfile.ghcr -t masking:1.1.1 .
+docker run masking:1.1.1 -v
+docker push ghcr.io/kibitan/masking:1.1.1
+```
+
+it can be used like this
+```sh
+docker run ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking:latest -v
+```
 
 
 ## after release
