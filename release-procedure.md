@@ -41,7 +41,6 @@ docker run masking:1.1.2-alpha -v
 # publish
 docker tag masking ghcr.io/kibitan/masking:1.1.2-alpha
 docker push ghcr.io/kibitan/masking:1.1.2-alpha
-
 # publish as latest
 docker tag masking:1.1.2-alpha ghcr.io/kibitan/masking:latest
 docker push ghcr.io/kibitan/masking:latest
