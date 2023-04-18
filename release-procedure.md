@@ -20,7 +20,10 @@ https://github.com/kibitan/masking/releases
 https://cli.github.com/manual/gh_release_create
 
 ### (optional) GitHub package - docker container
+https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
 it can be run like this
+`docker push ghcr.io/kibitan/masking:$(version_name)`
+
 `docker run -v ./masking.yml:/app/masking.yml ghcr.io/kibitan/masking:latest -v`
 
 
