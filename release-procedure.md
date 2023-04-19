@@ -21,6 +21,23 @@ it appears here: https://github.com/kibitan?ecosystem=rubygems&tab=packages
 https://github.com/kibitan/masking/releases
 https://cli.github.com/manual/gh_release_create
 
+### (optional) Dockerhub - docker container
+
+```sh
+docker login
+
+docker tag masking kibitan/masking
+docker push kibitan/masking
+```
+
+it appears here: https://hub.docker.com/repository/docker/kibitan/masking/general
+
+it can be used like this
+```sh
+docker run -v ./masking.yml:/app/masking.yml kibitan/masking
+```
+
+
 ### (optional) GitHub package - docker container
 https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
 https://github.com/skills/publish-packages
