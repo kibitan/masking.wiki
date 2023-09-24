@@ -10,7 +10,7 @@ e.g. https://github.com/kibitan/masking/pull/93
    
 
 ## release(publish to RubyGems)
-`rake release`
+`rake release` in the main branch
 
 ### (optional) GitHub package
 `gem push --key github --host https://rubygems.pkg.github.com/kibitan pkg/masking-(version).gem`
