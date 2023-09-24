@@ -24,7 +24,8 @@ https://cli.github.com/manual/gh_release_create
 ### (optional) Dockerhub - docker container
 
 ```sh
-docker login
+docker login -u kibitan
+# use/create access token here: https://hub.docker.com/settings/security
 
 docker tag masking kibitan/masking
 docker push kibitan/masking
