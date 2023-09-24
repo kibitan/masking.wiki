@@ -1,6 +1,6 @@
 ## before release
  - make the branch of version name. e.g. `v1.1.1`
- - changelog modify
+ - modify changelog
      - add version number and date
      - [in footer] add an annotation of version number
  - bump to version (`version.rb`, `Gemfile.lock`)
@@ -75,6 +75,8 @@ it appears here: https://github.com/kibitan?ecosystem=container&tab=packages
 ## after release
  - make the branch of version name. e.g. `increment_version_112`
  - version increment(version.rb, Gemfile.lock) to alpha version
+ - modify changelog
+     - add [Unreleased] section
 
 e.g. https://github.com/kibitan/masking/pull/44
 
