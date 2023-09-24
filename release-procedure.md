@@ -13,7 +13,17 @@ e.g. https://github.com/kibitan/masking/pull/93
 `bundle exec rake release` in the main branch
 
 ### (optional) GitHub package
-`gem push --key github --host https://rubygems.pkg.github.com/kibitan pkg/masking-(version).gem`
+
+
+
+```
+gem push --key github --host https://rubygems.pkg.github.com/kibitan pkg/masking-(version).gem
+```
+
+if there is auth error, look the token `vim ~/.gem/credentials`
+```
+:github: Bearer (token) # https://github.com/settings/tokens/1169883765 it needs only `write:packages` permission
+```
 
 it appears here: https://github.com/kibitan?ecosystem=rubygems&tab=packages
 
