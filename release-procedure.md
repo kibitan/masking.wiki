@@ -4,10 +4,9 @@
      - add version number and date
      - [in footer] add an annotation of version number
  - bump to version (`version.rb`, `Gemfile.lock`)
-
-     e.g. https://github.com/kibitan/masking/pull/30
-
  - make a PR (e.g. `Bump to v1.1.1`) & merge it 🚀 
+
+e.g. https://github.com/kibitan/masking/pull/93
    
 
 ## release(publish to RubyGems)
