@@ -27,7 +27,9 @@ https://cli.github.com/manual/gh_release_create
 docker login -u kibitan
 # use/create access token here: https://hub.docker.com/settings/security
 
-docker tag masking kibitan/masking
+docker build -t masking .
+docker tag masking masking:(version)
+docker tag masking:(version) kibitan/masking
 docker push kibitan/masking
 ```
 
