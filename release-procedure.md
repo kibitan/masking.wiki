@@ -78,6 +78,6 @@ it appears here: https://github.com/kibitan?ecosystem=container&tab=packages
  - modify changelog
      - add [Unreleased] section
 
-e.g. https://github.com/kibitan/masking/pull/44
+e.g. https://github.com/kibitan/masking/pull/94
 
- - make a PR (e.g. `[skip changelog] Bump to pre release 1.1.2-alpha`) & merge it 🚀 
+ - make a PR (e.g. `Bump to pre release 1.1.2-alpha`) & merge it 🚀 
