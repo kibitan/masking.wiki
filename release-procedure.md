@@ -50,6 +50,7 @@ https://docs.github.com/en/packages/working-with-a-github-packages-registry/work
 https://github.com/skills/publish-packages
 
 ```sh
+docker login ghcr.io -u kibitan # https://github.com/settings/tokens/1169883765 it needs only `write:packages` permission
 docker build -f Dockerfile.ghcr --build-arg MASKING_VERSION=(version) -t ghcr.io/kibitan/masking:(version) .
 
 # check works properly
